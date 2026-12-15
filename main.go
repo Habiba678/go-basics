@@ -266,6 +266,7 @@ func main() {
 	pruefung()
 	temperatur()
 	dayOfWeek()
+	trafficLight()
 }
 
 // DE: Diese Funktion bewertet ein Prüfungsergebnis
@@ -325,5 +326,21 @@ func dayOfWeek() {
 	default:
 		fmt.Println("other day")
 
+	}
+}
+
+//exercise//
+
+func trafficLight() {
+	var color int = 5
+	switch color {
+	case 1:
+		fmt.Println("Red")
+	case 2:
+		fmt.Println("Yellow")
+	case 3:
+		fmt.Println("Green")
+	default:
+		fmt.Println("invalid color")
 	}
 }
