@@ -265,6 +265,7 @@ func main() {
 
 	pruefung()
 	temperatur()
+	dayOfWeek()
 }
 
 // DE: Diese Funktion bewertet ein Prüfungsergebnis
@@ -300,5 +301,29 @@ func temperatur() {
 		fmt.Println("warm")
 	} else {
 		fmt.Println("kalt")
+	}
+}
+
+//DE: switch ermöglich eine Fallunterscheidung.
+//EN: switch allows branching based on different cases.
+
+//DE: case definiert einen möglichen Fall.
+//EN: case definse a possible case.
+
+//DE: default wird ausgeführt, wenn kein Fall zutrifft.
+//EN: default is executed when no case matches.
+
+func dayOfWeek() {
+	var day int = 3
+	switch day {
+	case 1:
+		fmt.Println("Monday")
+	case 2:
+		fmt.Println("Tuesday")
+	case 3:
+		fmt.Println("Wednesday")
+	default:
+		fmt.Println("other day")
+
 	}
 }
