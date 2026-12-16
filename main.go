@@ -267,6 +267,9 @@ func main() {
 	temperatur()
 	dayOfWeek()
 	trafficLight()
+	countNumbers()
+	printNumubers()
+	showPerson("David", 25)
 }
 
 // DE: Diese Funktion bewertet ein Prüfungsergebnis
@@ -329,8 +332,6 @@ func dayOfWeek() {
 	}
 }
 
-//exercise//
-
 func trafficLight() {
 	var color int = 5
 	switch color {
@@ -343,4 +344,30 @@ func trafficLight() {
 	default:
 		fmt.Println("invalid color")
 	}
+}
+
+// DE: Eine for-schleife wiederholt einen Codeblock.
+// EN: A for loop repeats a block of code.
+
+func countNumbers() {
+	for i := 1; i <= 5; i++ {
+		fmt.Println(i)
+	}
+}
+
+func printNumubers() {
+	for i := 1; i <= 10; i++ {
+		fmt.Println(i)
+	}
+}
+
+/*
+	func showAge(age int) {
+		fmt.Println("Your age is", age)
+
+}
+*/
+func showPerson(name string, age int) {
+	fmt.Println(name, "is", age, "years old")
+
 }
