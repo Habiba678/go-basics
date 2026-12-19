@@ -270,6 +270,11 @@ func main() {
 	countNumbers()
 	printNumubers()
 	showPerson("David", 25)
+	showResult()
+	showProduct()
+	showName()
+	showCities()
+	showNumbers()
 }
 
 // DE: Diese Funktion bewertet ein Prüfungsergebnis
@@ -370,4 +375,49 @@ func printNumubers() {
 func showPerson(name string, age int) {
 	fmt.Println(name, "is", age, "years old")
 
+}
+
+// DE: return gibt einen Wert aus einer Funktion zurück.
+// EN: return returns a value from a function.
+func add(a int, b int) int {
+	return a + b
+
+}
+func showResult() {
+	result := add(3, 5)
+	fmt.Println(result)
+}
+
+func multiply(a int, b int) int {
+	return a * b
+}
+
+func showProduct() {
+	results := multiply(6, 4)
+	fmt.Println(results)
+}
+
+// DE: for range durchläuft die Elemente einer Datensammlung.
+// EN: for range iterates over the elements of a collection.
+
+func showName() {
+	names := []string{"David", "Thomas", "Alex"}
+	for _, name := range names {
+		fmt.Println(name)
+	}
+}
+
+func showCities() {
+	city := []string{"Bielefeld", "Berlin", "Hamburg", "München"}
+	for index, cities := range city {
+		fmt.Println(index, cities)
+
+	}
+}
+
+func showNumbers() {
+	nambers := []int{10, 20, 30, 40}
+	for _, namber := range nambers {
+		fmt.Println(namber)
+	}
 }
