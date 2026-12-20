@@ -275,6 +275,8 @@ func main() {
 	showName()
 	showCities()
 	showNumbers()
+	showArray()
+	showColors()
 }
 
 // DE: Diese Funktion bewertet ein Prüfungsergebnis
@@ -420,4 +422,21 @@ func showNumbers() {
 	for _, namber := range nambers {
 		fmt.Println(namber)
 	}
+}
+
+// DE: Ein Array speichert eine feste Anzahl von
+// Elementen desselben Datentyps.
+// EN: An array stores a fixed number of
+// elements of the same data type.
+
+func showArray() {
+	numbers := [3]int{10, 20, 30}
+	fmt.Println(numbers)
+
+}
+
+func showColors() {
+	colors := [4]string{"Red", "Blue", "Green", "Yellow"}
+	fmt.Println(colors[1])
+	fmt.Println(colors[3])
 }
